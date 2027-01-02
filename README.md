@@ -1,4 +1,4 @@
-# PolarResNet-WBC: Enhancing White Blood Cell Classification via Polar Image Encoding and Residual Learning
+# ![PolarResNet-WBC: Enhancing White Blood Cell Classification via Polar Image Encoding and Residual Learning](assets/project-banner.svg)
 
 This project, undertaken as part of an internship at the National Institute of Technology, Tiruchirappalli (NIT Trichy), introduces **PolarResNet-WBC**, a deep learning framework for robust white blood cell (WBC) classification. It combines polar-domain preprocessing with a lightweight residual skip-connected Convolutional Neural Network (CNN) to enhance image analysis. This approach addresses common challenges in biomedical imaging, such as orientation variance and subtle morphological differences between cell types.
 
